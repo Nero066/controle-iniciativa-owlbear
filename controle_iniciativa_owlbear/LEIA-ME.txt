@@ -1,0 +1,39 @@
+# Controle de Iniciativa — Owlbear Rodeo 2
+
+Extensão simples em português para acompanhar ordem de iniciativa e turnos.
+
+## O que já faz
+- Cadastro manual de combatentes com nome, iniciativa e URL de retrato.
+- Ordenação automática da maior iniciativa para a menor.
+- Retratos em faixa horizontal dentro do painel da extensão.
+- Destaque do combatente atual.
+- Botões Anterior e Próximo turno.
+- Contador de rodadas.
+- Edição de iniciativa e remoção de combatentes.
+- Menu de contexto nos tokens da camada CHARACTER: "Adicionar à iniciativa".
+- Estado compartilhado entre os participantes da sala por meio dos metadados da sala.
+
+## Requisitos
+- Node.js LTS instalado.
+- Conta Owlbear Rodeo 2.
+- Para disponibilizar aos jogadores, hospedar a pasta `dist` em um serviço de hospedagem estática com HTTPS (por exemplo, GitHub Pages ou Netlify).
+
+## Testar localmente
+1. Extraia o ZIP.
+2. Abra a pasta no terminal.
+3. Execute `npm install`.
+4. Execute `npm run dev`.
+5. No Owlbear, adicione uma extensão usando o endereço local mostrado pelo Vite, acrescentando `/manifest.json` (ex.: `http://localhost:5173/manifest.json`). O Owlbear precisa conseguir acessar esse endereço no mesmo computador.
+6. Ative a extensão na sala.
+
+## Publicar
+1. Execute `npm install` e depois `npm run build`.
+2. Publique o conteúdo da pasta `dist` em hospedagem estática HTTPS.
+3. O manifesto estará em `/manifest.json` na raiz publicada.
+4. No Owlbear, adicione a extensão usando a URL HTTPS completa do manifesto.
+
+## Observação sobre a barra superior
+A versão inicial apresenta a faixa de retratos dentro do painel da extensão (popover), que é a superfície padrão de ação do Owlbear. Ela não injeta uma barra fixa sobre toda a interface do Owlbear. Podemos evoluir essa apresentação depois de validar o funcionamento e escolher a melhor superfície suportada pelo SDK.
+
+## Observação sobre permissões
+A sincronização usa os metadados da sala. Configure as permissões da sala para que os participantes possam usar a extensão conforme desejado. Esta versão ainda não restringe os botões de controle apenas ao Mestre.

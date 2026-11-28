@@ -1,0 +1,15 @@
+{
+  "name": "Controle de Iniciativa",
+  "version": "1.0.0",
+  "manifest_version": 1,
+  "author": "Sua Mesa",
+  "description": "Controle simples de turnos e iniciativa em português.",
+  "icon": "/icon.svg",
+  "action": {
+    "title": "Iniciativa",
+    "icon": "/icon.svg",
+    "popover": "/",
+    "height": 620,
+    "width": 440
+  }
+}
